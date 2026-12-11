@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\small
+\caption{METR-LA mean daily Kendall's $\tau$ between forecast and retrospective rankings (15 test days; descriptive).}
+\label{tab:kendall}
+\begin{tabular}{lcc}
+\toprule
+Method & $\lambda=1$ & $\lambda=3$ \\
+\midrule
+Plug-in & 0.824 & 0.846 \\
+Persistence & 0.836 & 0.848 \\
+Moving average (3) & 0.834 & 0.861 \\
+EWMA--dispersion & 0.836 & 0.857 \\
+EWMA--innovation & 0.826 & 0.840 \\
+GARCH(1,1) & 0.836 & 0.848 \\
+Constant ratio & 0.834 & 0.846 \\
+Ridge regression & 0.838 & 0.844 \\
+Gradient boosting & 0.836 & 0.846 \\
+Zero radius & 0.832 & 0.824 \\
+Neural ensemble & 0.836 & 0.851 \\
+\bottomrule
+\end{tabular}
+\end{table}

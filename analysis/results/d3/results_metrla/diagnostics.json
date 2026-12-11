@@ -1,0 +1,78 @@
+{
+  "n_samples": {
+    "train": 1512,
+    "val": 504,
+    "test": 540
+  },
+  "target_periods": {
+    "train": [
+      8,
+      49
+    ],
+    "val": [
+      50,
+      63
+    ],
+    "test": [
+      64,
+      78
+    ]
+  },
+  "centre_forecast_RMSE_test": 0.12260972239519718,
+  "cap_active_share_test": 0.5203703703703704,
+  "zero_cap_share_test": 0.0,
+  "mean_cap_gap_test": 0.01931362608397973,
+  "mean_abs_rdag_minus_rstar_test": 0.010845123948282187,
+  "const_ratio": 2.225903055648373,
+  "ewma_d_lambda": 0.5,
+  "ewma_innov_lambda": 0.7,
+  "garch": {
+    "alpha": 0.32080739713862566,
+    "beta": 2.9989325288720455e-14,
+    "converged": true
+  },
+  "huber_delta": 0.01,
+  "mlp_epochs": [
+    37,
+    43,
+    32,
+    34,
+    38
+  ],
+  "data_info": {
+    "period": "day",
+    "n_periods_total": 84,
+    "n_periods_kept": 79,
+    "dropped": [
+      "2012-03-26",
+      "2012-03-27",
+      "2012-04-25",
+      "2012-06-01",
+      "2012-06-18"
+    ],
+    "n_groups": 12,
+    "n_ff_periods": 50,
+    "excluded_dates": [
+      "2012-05-28"
+    ]
+  },
+  "calendar_levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "settings": {
+    "hi": 0.9,
+    "lo": 0.7,
+    "period": "day",
+    "m": 5,
+    "ell": 3,
+    "kappa": 1.0,
+    "rho": 0.5,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "bs": 64
+  }
+}

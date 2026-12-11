@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Corridor-alert diagnostic: capture@$k$ over 70 PEMS-BAY test weekdays (burden outcome unless stated).}
+\label{tab:decisions}
+\begin{tabular}{lrrr}
+\toprule
+Policy & $k=2$ & $k=3$ & $k=4$ \\
+\midrule
+Random (expectation) & 0.167 & 0.250 & 0.333 \\
+Previous-day outcome rule & 0.629 & 0.686 & 0.768 \\
+Score, $\lambda=0$ & 0.271 & 0.486 & 0.675 \\
+Neural, $\lambda$ selected on validation & 0.271 & 0.467 & 0.664 \\
+Neural, $\lambda=1$ & 0.243 & 0.471 & 0.625 \\
+Neural, $\lambda=3$ & 0.157 & 0.376 & 0.575 \\
+\midrule
+Variability outcome: Previous-day outcome rule & 0.557 & 0.729 & 0.750 \\
+Variability outcome: Score, $\lambda=0$ & 0.257 & 0.490 & 0.646 \\
+\bottomrule
+\end{tabular}
+\end{table}

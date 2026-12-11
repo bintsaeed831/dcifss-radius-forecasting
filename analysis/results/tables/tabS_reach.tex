@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Output map that can reach the cap (main PEMS-BAY design, 70 test weekdays). Upper block: compatible-target MAE; lower block: paired daily MAE differences with 95\% intervals.}
+\label{tab:reach}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+ & Pooled & Cap-active & Cap-inactive \\
+\midrule
+Bounded MLP, saved run & 0.01084 & 0.00339 & 0.01918 \\
+Bounded MLP, retrained & 0.01084 & 0.00339 & 0.01918 \\
+Reachable-cap MLP & 0.01063 & 0.00322 & 0.01894 \\
+Corrected plug-in, fixed & 0.01089 & 0.00263 & 0.02014 \\
+\midrule
+Reachable $-$ retrained & $-0.00021$ [$-0.00030$, $-0.00011$] & $-0.00016$ [$-0.00024$, $-0.00007$] & $-0.00029$ [$-0.00053$, $-0.00006$] \\
+Reachable $-$ corrected plug-in & $-0.00026$ [$-0.00134$, $+0.00073$] & $+0.00061$ [$+0.00020$, $+0.00103$] & $-0.00122$ [$-0.00376$, $+0.00108$] \\
+Retrained $-$ corrected plug-in & $-0.00005$ [$-0.00113$, $+0.00095$] & $+0.00076$ [$+0.00035$, $+0.00120$] & $-0.00093$ [$-0.00351$, $+0.00139$] \\
+\bottomrule
+\end{tabular}
+}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize Retrained and reachable-cap networks were trained in the same software environment with identical inputs, seeds, loss, Huber grid and early stopping; the reachable map is $\hat r=\tilde R\min\{1,1.05\,\sigma(z)\}$.\end{minipage}
+\end{table}

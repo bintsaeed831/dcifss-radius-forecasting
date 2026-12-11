@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Radius added to the previous-day rule: paired change in capture@3 relative to the previous-day rule (capture 0.686), with 95\% intervals, over the 70 PEMS-BAY test weekdays.}
+\label{tab:prevday}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Coefficient & Neural forecast & Corrected plug-in, fixed & Retrospective radius \\
+\midrule
+$\lambda=-1$ & $+0.038$ [$+0.005$, $+0.071$] & $+0.052$ [$+0.019$, $+0.086$] & $+0.067$ [$+0.038$, $+0.100$] \\
+$\lambda=-0.5$ & $+0.029$ [$+0.005$, $+0.052$] & $+0.052$ [$+0.029$, $+0.076$] & $+0.043$ [$+0.014$, $+0.071$] \\
+$\lambda=+0.5$ & $+0.005$ [$0.000$, $+0.014$] & $-0.005$ [$-0.014$, $0.000$] & $-0.014$ [$-0.029$, $0.000$] \\
+$\lambda=+1$ & $-0.038$ [$-0.076$, $-0.005$] & $-0.038$ [$-0.081$, $0.000$] & $-0.071$ [$-0.114$, $-0.033$] \\
+Selected $\lambda$ & $+0.024$ [$+0.005$, $+0.048$] & $+0.033$ [$+0.005$, $+0.062$] & $+0.033$ [$+0.010$, $+0.062$] \\
+\bottomrule
+\end{tabular}
+}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize Rule: flag the three corridors with the largest $B_{u,t-1}+\lambda\bar r_{u,t}$. Negative $\lambda$ moves corridors with stable recent assessments up the list. The selected $\lambda$ is chosen on each fold's validation weekdays from $\{-3,-1,-0.5,0,0.5,1,3\}$. The retrospective radius uses target-period data and is not an operational forecast.\end{minipage}
+\end{table}

@@ -1,0 +1,30 @@
+\begin{table}[H]
+\centering
+\small
+\caption{PEMS-BAY radius errors over 7 rolling-origin folds (70 test weekdays, 2,520 cells). MAE against the compatible target $r^\dagger$ (pooled and by cap stratum) and against the retrospective radius $r^\star$. Lower is better.}
+\label{tab:errors}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Pooled & Cap-active & Cap-inactive & vs $r^\star$ \\
+\midrule
+Bounded neural MLP & 0.01084 & 0.00339 & 0.01918 & 0.02140 \\
+Corrected plug-in, fixed & 0.01089 & 0.00263 & 0.02014 & 0.02158 \\
+Corrected plug-in, validated & 0.01069 & 0.00349 & 0.01876 & 0.02045 \\
+Residual learner & 0.01077 & 0.00278 & 0.01973 & 0.02128 \\
+Stacked learner & 0.01056 & 0.00404 & 0.01786 & 0.02009 \\
+Persistence & 0.01289 & 0.00361 & 0.02330 & 0.02326 \\
+Plug-in & 0.01350 & 0.00668 & 0.02116 & 0.02054 \\
+HAR & 0.01292 & 0.00287 & 0.02419 & 0.02387 \\
+Ridge & 0.01286 & 0.00600 & 0.02054 & 0.02155 \\
+Gradient boosting & 0.01216 & 0.00460 & 0.02064 & 0.02193 \\
+EWMA (dispersion) & 0.01312 & 0.00346 & 0.02395 & 0.02311 \\
+EWMA (innovation) & 0.01409 & 0.00419 & 0.02520 & 0.02311 \\
+GARCH(1,1) & 0.01321 & 0.00282 & 0.02486 & 0.02369 \\
+\midrule
+Always cap (diagnostic) & 0.02700 & 0.00000 & 0.05727 & 0.04110 \\
+Zero radius (diagnostic) & 0.04633 & 0.03255 & 0.06179 & 0.04303 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize The neural row is the mean of the bounded predictions of five networks (seeds 0--4). Cap strata are assigned after the target period is observed. Always cap and zero radius are diagnostic references.\end{minipage}
+\end{table}

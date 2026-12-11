@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Matched window sweep on PEMS-BAY (19 folds, 95 test weekdays shared by all windows): paired daily compatible-target MAE differences, neural minus comparator, with 95\% intervals.}
+\label{tab:window}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Comparator & $m=3$ & $m=4$ & $m=5$ \\
+\midrule
+Persistence & $-0.00176$ [$-0.00245$, $-0.00110$]$^{*}$ & $-0.00075$ [$-0.00128$, $-0.00019$]$^{*}$ & $+0.00079$ [$+0.00044$, $+0.00116$]$^{*}$ \\
+Plug-in & $-0.00274$ [$-0.00369$, $-0.00184$]$^{*}$ & $-0.00053$ [$-0.00112$, $+0.00010$] & $+0.00079$ [$+0.00022$, $+0.00136$]$^{*}$ \\
+Corrected plug-in, fixed & $-0.00012$ [$-0.00097$, $+0.00066$] & $+0.00049$ [$-0.00011$, $+0.00111$] & $+0.00081$ [$+0.00037$, $+0.00125$]$^{*}$ \\
+Corrected plug-in, validated & $+0.00012$ [$-0.00082$, $+0.00093$] & $+0.00062$ [$-0.00024$, $+0.00138$] & $+0.00116$ [$+0.00068$, $+0.00163$]$^{*}$ \\
+Residual learner & $+0.00005$ [$-0.00058$, $+0.00066$] & $+0.00068$ [$+0.00021$, $+0.00120$]$^{*}$ & $+0.00093$ [$+0.00053$, $+0.00134$]$^{*}$ \\
+Stacked learner & $+0.00015$ [$-0.00062$, $+0.00085$] & $+0.00068$ [$+0.00009$, $+0.00126$] & $+0.00140$ [$+0.00095$, $+0.00182$]$^{*}$ \\
+HAR & $-0.00159$ [$-0.00229$, $-0.00090$]$^{*}$ & $-0.00103$ [$-0.00160$, $-0.00040$]$^{*}$ & $+0.00033$ [$-0.00015$, $+0.00081$] \\
+\midrule
+Neural MAE & 0.01084 & 0.00787 & 0.00630 \\
+\bottomrule
+\end{tabular}
+}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize $^{*}$: Holm-adjusted $p<0.05$ within the window (7 comparators). Negative values favor the neural estimator. Each window defines its own target, so values are compared within a column.\end{minipage}
+\end{table}

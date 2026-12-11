@@ -1,0 +1,40 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{float}
+\usetikzlibrary{arrows.meta}
+\definecolor{cPol}{HTML}{3B5BA5}
+\definecolor{cShr}{HTML}{2E8B57}
+\definecolor{cCO}{HTML}{8C5A3C}
+\definecolor{cInk}{HTML}{2D3748}
+\definecolor{paperBlue}{HTML}{1F77B4}
+\newcommand{\ifwg}{\mathrm{IFWG}}
+\title{capture@}
+\author{SANIA SALEEM}
+\date{December 2026}
+\pgfplotsset{compat=1.18}
+
+\begin{document}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.8\linewidth,height=0.5\linewidth,xlabel={$\lambda$},ylabel={Mean capture@3},ymin=0.2,ymax=0.75,
+  legend style={font=\footnotesize,at={(0.98,0.5)},anchor=east},ymajorgrids=true,grid style={dotted,gray!50},axis lines=left]
+\addplot[mark=*,thick,paperBlue] coordinates {(0,0.486)(0.25,0.481)(0.5,0.481)(0.75,0.471)(1,0.471)(1.5,0.443)(2,0.429)(3,0.376)};
+\addlegendentry{Neural score, burden}
+\addplot[mark=square*,thick,orange!80!black] coordinates {(0,0.490)(0.25,0.486)(0.5,0.486)(0.75,0.471)(1,0.471)(1.5,0.443)(2,0.419)(3,0.362)};
+\addlegendentry{Neural score, variability}
+\addplot[dashed,gray,thick] coordinates {(0,0.686)(3,0.686)};
+\addlegendentry{Previous-day outcome (burden)}
+\addplot[dotted,gray,thick] coordinates {(0,0.25)(3,0.25)};
+\addlegendentry{Random}
+\end{axis}
+\end{tikzpicture}
+\caption{Capture@3 versus risk coefficient on 70 test weekdays (forecasts held fixed).}
+\label{fig:capture-lambda}
+\end{figure}
+
+\end{document}

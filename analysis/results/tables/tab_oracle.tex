@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Oracle-radius diagnostic: paired change in capture@3 relative to $\lambda=0$, with the forecast centers held fixed and only the radius source changed.}
+\label{tab:oracle}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Radius source & $\lambda=-1$ & $\lambda=1$ & $\lambda=3$ \\
+\midrule
+Neural forecast & $+0.048$ [$+0.010$, $+0.086$] & $-0.014$ [$-0.029$, $0.000$] & $-0.110$ [$-0.157$, $-0.062$] \\
+Compatible target & $+0.033$ [$+0.005$, $+0.071$] & $-0.029$ [$-0.062$, $0.000$] & $-0.090$ [$-0.133$, $-0.048$] \\
+Retrospective radius & $+0.062$ [$+0.029$, $+0.095$] & $-0.019$ [$-0.048$, $0.000$] & $-0.100$ [$-0.157$, $-0.048$] \\
+Uncapped dispersion & $+0.038$ [$0.000$, $+0.081$] & $-0.019$ [$-0.048$, $+0.010$] & $-0.095$ [$-0.152$, $-0.043$] \\
+\bottomrule
+\end{tabular}
+}
+\par\smallskip
+\begin{minipage}{0.97\linewidth}\footnotesize Pointwise 95\% circular-block-bootstrap intervals (20,000 resamples, block length 5, seed 2026). All sources other than the neural forecast use target-period data and are not operational forecasts.\end{minipage}
+\end{table}

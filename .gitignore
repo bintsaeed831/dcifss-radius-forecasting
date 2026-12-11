@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Working folders created by the notebook
+circular_work/
+
+# Large raw data (download separately)
+PEMS-BAY.csv
+METR-LA.csv
+PEMS-BAY_cleaned.csv
+pems_bay_speed_clean_full.csv
