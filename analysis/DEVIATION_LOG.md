@@ -101,3 +101,13 @@ original run, which the original notebook did not record.
 Figure 6 uses the figure notebook's own block-bootstrap routine. Its intervals differ from those of the strata table
 (computed by the analysis notebook) in the fifth decimal place (for example 0.00034 against 0.00035); the means are
 identical.
+
+## Repository
+
+The analyses were prepared against the authors' earlier repository `f2025109004-creator/dcifss-radius-forecasting`,
+which is the repository named in `analysis_plan.md`. The repository's contents were then placed in
+`bintsaeed831/dcifss-radius-forecasting` (first commit `004e105831ad0704729f67ceda2b9cc0625b48c8`), and the notebook
+now downloads the saved results of the initial runs from that commit instead of commit `83a67aa` of the earlier
+repository. The four files it downloads have, in this repository, exactly the SHA-256 fingerprints recorded in the
+notebook for the files used in the manuscript, and the notebook checks them before use, so the computation is
+unchanged.

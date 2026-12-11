@@ -17,10 +17,12 @@ numbers with the manuscript; its last cell downloads `manuscript_results.zip`.
 
 The analysis plans were written during manuscript preparation, after an internal review of the draft, and are kept
 exactly as hashed; their wording ("revision", "reviewer concern", `REVISION_NOTES.md`) refers to that internal review
-and to the working title of `DEVIATION_LOG.md`.
+and to the working title of `DEVIATION_LOG.md`, and the repository they name (`f2025109004-creator/...`) is the
+authors' earlier repository (see "Repository" in `DEVIATION_LOG.md`).
 
 The verification run used this notebook under an earlier working title (`revision_experiments.ipynb`, writing
 `revision_results.zip`); since then only labels in the notebook were changed (title, Google Drive folder name, output
-file name, comments), not the computation. Three tables in `results/tables/` (`tab_folds`, `tab_oracle`,
+file name, comments) and the address from which it downloads the saved results of the initial runs, which now points
+to this repository (see "Repository" in `DEVIATION_LOG.md`); the computation is unchanged. Three tables in `results/tables/` (`tab_folds`, `tab_oracle`,
 `tab_prevday`) were later set to shrink to the journal's text width; their numbers are identical to the
 verification run's.

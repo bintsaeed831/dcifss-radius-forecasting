@@ -1,4 +1,5 @@
 cff-version: 1.2.0
+type: software
 message: "If you use this repository, please cite it as below."
 title: "Benchmarking Learned Radius Forecasting in Dynamic Circular Intuitionistic Fuzzy Soft Sets: Code, Data and Results"
 authors:
@@ -21,4 +22,15 @@ authors:
 version: "2.0.0"
 date-released: "2026-12-11"
 license: MIT
-repository-code: "https://github.com/f2025109004-creator/dcifss-radius-forecasting"
+repository-code: "https://github.com/bintsaeed831/dcifss-radius-forecasting"
+abstract: "Code, analysis plans, deviation log and result files for the manuscript 'Benchmarking Learned Radius Forecasting in Dynamic Circular Intuitionistic Fuzzy Soft Sets: Admissibility, Accuracy and Traffic-Priority Decisions'. The notebook analysis/reproduce_manuscript.ipynb regenerates every results table of the manuscript and its supplement and every number quoted in the text, using the public METR-LA and PEMS-BAY traffic-speed data and the saved results of the initial runs stored in this repository."
+keywords:
+  - circular intuitionistic fuzzy soft sets
+  - temporal radius forecasting
+  - forecast-origin consistency
+  - bias-corrected plug-in
+  - rolling-origin evaluation
+  - traffic speed data
+  - PEMS-BAY
+  - METR-LA
+  - reproducible research
