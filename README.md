@@ -1,7 +1,7 @@
 # Reproducibility bundle
 
-**Benchmarking Learned Radius Forecasting in Dynamic Circular Intuitionistic Fuzzy Soft Sets:
-Admissibility, Accuracy and Traffic-Priority Decisions**
+**Forecasting Assessment Instability in Dynamic Circular Intuitionistic
+Fuzzy Soft Sets: Admissibility, Accuracy and Decision Value**
 
 Muhammad Saeed¹, Sania Saleem¹, Sidra Saeed², Zeshan Aslam Khan³ (2026)
 
