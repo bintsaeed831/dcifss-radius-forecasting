@@ -1,4 +1,5 @@
-# Pre-specified analysis plan — revision of "Benchmarking Learned Radius Forecasting in DCIFSS"
+# Pre-specified analysis plan — revision of "Forecasting Assessment Instability in Dynamic Circular Intuitionistic
+Fuzzy Soft Sets: Admissibility, Accuracy and Decision Value"
 
 Written 2026-12-03 (Asia/Karachi), before any new outcome was computed. The SHA-256 of this
 file is stored in `analysis_plan.sha256`. Any departure from it is recorded in the
