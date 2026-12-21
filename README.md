@@ -3,11 +3,13 @@
 **Forecasting Assessment Instability in Dynamic Circular Intuitionistic
 Fuzzy Soft Sets: Admissibility, Accuracy and Decision Value**
 
-Muhammad Saeed¹, Sania Saleem¹, Sidra Saeed², Zeshan Aslam Khan³ (2026)
+Muhammad Saeed¹, Sania Saleem¹, Sidra Saeed², Dramane Thiombiano3, Zeshan Aslam Khan4 (2026)
 
 ¹ Department of Mathematics, University of Management and Technology, Lahore, Pakistan
 ² Department of Artificial Intelligence, University of Management and Technology, Lahore, Pakistan
 ³ International Graduate School of Artificial Intelligence, National Yunlin University of Science and
+  Technology, Douliu, Taiwan
+ 4 International Graduate School of Artificial Intelligence, National Yunlin University of Science and
   Technology, Douliu, Taiwan (corresponding author)
  
 This repository contains the code, data instructions, analysis plans and result files of the manuscript. Every
